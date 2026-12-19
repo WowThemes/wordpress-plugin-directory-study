@@ -1,0 +1,5 @@
+data/plugins.json
+__pycache__/
+*.html
+.DS_Store
+FINDINGS.md
